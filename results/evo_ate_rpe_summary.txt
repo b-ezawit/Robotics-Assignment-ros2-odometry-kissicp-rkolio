@@ -1,0 +1,85 @@
+=== EVO APE (ATE, SE(3) aligned) ===
+--------------------------------------------------------------------------------
+Loaded 271 stamps and poses from: data/kitti_04_gt.tum
+Loaded 182 stamps and poses from: results/kiss_icp_estimated.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 182 of max. 182 possible matching timestamps between...
+	data/kitti_04_gt.tum
+and:	results/kiss_icp_estimated.tum
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99985937  0.01193661  0.01177975]
+ [ 0.00313726 -0.82314735  0.56781916]
+ [ 0.01647431 -0.56770235 -0.82306904]]
+Translation of alignment:
+[13.36296546 -0.38632825  0.40508255]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 182 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	9.569150
+      mean	3.069434
+    median	1.959285
+       min	1.039464
+      rmse	4.031616
+       sse	2958.214437
+       std	2.613905
+
+--------------------------------------------------------------------------------
+Plotting results... 
+/home/beza/evo_venv/lib/python3.10/site-packages/evo/tools/plot.py:251: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Plot saved to results/ate_plot_raw.png
+Plot saved to results/ate_plot_map.png
+
+=== EVO RPE (RPE, SE(3) aligned, 1m delta) ===
+--------------------------------------------------------------------------------
+Loaded 271 stamps and poses from: data/kitti_04_gt.tum
+Loaded 182 stamps and poses from: results/kiss_icp_estimated.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 182 of max. 182 possible matching timestamps between...
+	data/kitti_04_gt.tum
+and:	results/kiss_icp_estimated.tum
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99985937  0.01193661  0.01177975]
+ [ 0.00313726 -0.82314735  0.56781916]
+ [ 0.01647431 -0.56770235 -0.82306904]]
+Translation of alignment:
+[13.36296546 -0.38632825  0.40508255]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 181 pairs with delta 1.0 (m) among 182 poses using consecutive pairs.
+Compared 181 relative pose pairs, delta = 1.0 (m) with consecutive pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	12.345826
+      mean	0.264962
+    median	0.025519
+       min	0.001384
+      rmse	1.291535
+       sse	301.919504
+       std	1.264064
+
+--------------------------------------------------------------------------------
+Plotting results... 
+/home/beza/evo_venv/lib/python3.10/site-packages/evo/tools/plot.py:251: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Plot saved to results/rpe_plot_raw.png
+Plot saved to results/rpe_plot_map.png

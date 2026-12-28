@@ -1,0 +1,18 @@
+# Datasets and ROS 2 bags
+data/
+*.db3
+*.mcap
+*.bag
+*.zip
+
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
