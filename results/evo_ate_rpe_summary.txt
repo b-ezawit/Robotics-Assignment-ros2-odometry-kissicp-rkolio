@@ -1,85 +1,123 @@
-=== EVO APE (ATE, SE(3) aligned) ===
 --------------------------------------------------------------------------------
 Loaded 271 stamps and poses from: data/kitti_04_gt.tum
-Loaded 182 stamps and poses from: results/kiss_icp_estimated.tum
+Loaded 270 stamps and poses from: results/kiss_icp_estimated.tum
 --------------------------------------------------------------------------------
 Synchronizing trajectories (nearest_time method)...
 Timestamps are sorted, using binary search for matching.
-Found 182 of max. 182 possible matching timestamps between...
+Found 270 of max. 270 possible matching timestamps between...
 	data/kitti_04_gt.tum
 and:	results/kiss_icp_estimated.tum
 ..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
 --------------------------------------------------------------------------------
 Aligning using Umeyama's method...
 Rotation of alignment:
-[[ 0.99985937  0.01193661  0.01177975]
- [ 0.00313726 -0.82314735  0.56781916]
- [ 0.01647431 -0.56770235 -0.82306904]]
+[[ 0.99989174  0.01305385  0.00679073]
+ [ 0.00469904 -0.72060923  0.69332551]
+ [ 0.01394403 -0.69321854 -0.72059255]]
 Translation of alignment:
-[13.36296546 -0.38632825  0.40508255]
+[ 0.02857695 -0.5496036   0.39971558]
 Scale correction: 1.0
 --------------------------------------------------------------------------------
-Compared 182 absolute pose pairs.
+Compared 270 absolute pose pairs.
 Calculating APE for translation part pose relation...
 --------------------------------------------------------------------------------
 APE w.r.t. translation part (m)
 (with SE(3) Umeyama alignment)
 
-       max	9.569150
-      mean	3.069434
-    median	1.959285
-       min	1.039464
-      rmse	4.031616
-       sse	2958.214437
-       std	2.613905
+       max	0.973005
+      mean	0.277491
+    median	0.238127
+       min	0.077416
+      rmse	0.321509
+       sse	27.909308
+       std	0.162378
 
 --------------------------------------------------------------------------------
 Plotting results... 
-/home/beza/evo_venv/lib/python3.10/site-packages/evo/tools/plot.py:251: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
-  plt.show()
 Plot saved to results/ate_plot_raw.png
 Plot saved to results/ate_plot_map.png
-
-=== EVO RPE (RPE, SE(3) aligned, 1m delta) ===
 --------------------------------------------------------------------------------
 Loaded 271 stamps and poses from: data/kitti_04_gt.tum
-Loaded 182 stamps and poses from: results/kiss_icp_estimated.tum
+Loaded 270 stamps and poses from: results/kiss_icp_estimated.tum
 --------------------------------------------------------------------------------
 Synchronizing trajectories (nearest_time method)...
 Timestamps are sorted, using binary search for matching.
-Found 182 of max. 182 possible matching timestamps between...
+Found 270 of max. 270 possible matching timestamps between...
 	data/kitti_04_gt.tum
 and:	results/kiss_icp_estimated.tum
 ..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
 --------------------------------------------------------------------------------
 Aligning using Umeyama's method...
 Rotation of alignment:
-[[ 0.99985937  0.01193661  0.01177975]
- [ 0.00313726 -0.82314735  0.56781916]
- [ 0.01647431 -0.56770235 -0.82306904]]
+[[ 0.99989174  0.01305385  0.00679073]
+ [ 0.00469904 -0.72060923  0.69332551]
+ [ 0.01394403 -0.69321854 -0.72059255]]
 Translation of alignment:
-[13.36296546 -0.38632825  0.40508255]
+[ 0.02857695 -0.5496036   0.39971558]
 Scale correction: 1.0
 --------------------------------------------------------------------------------
-Found 181 pairs with delta 1.0 (m) among 182 poses using consecutive pairs.
-Compared 181 relative pose pairs, delta = 1.0 (m) with consecutive pairs.
+Found 269 pairs with delta 1.0 (m) among 270 poses using consecutive pairs.
+Compared 269 relative pose pairs, delta = 1.0 (m) with consecutive pairs.
 Calculating RPE for translation part pose relation...
 --------------------------------------------------------------------------------
 RPE w.r.t. translation part (m)
 for delta = 1.0 (m) using consecutive pairs
 (with SE(3) Umeyama alignment)
 
-       max	12.345826
-      mean	0.264962
-    median	0.025519
-       min	0.001384
-      rmse	1.291535
-       sse	301.919504
-       std	1.264064
+       max	0.064127
+      mean	0.020461
+    median	0.018460
+       min	0.003022
+      rmse	0.023039
+       sse	0.142782
+       std	0.010590
 
 --------------------------------------------------------------------------------
 Plotting results... 
-/home/beza/evo_venv/lib/python3.10/site-packages/evo/tools/plot.py:251: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
-  plt.show()
 Plot saved to results/rpe_plot_raw.png
 Plot saved to results/rpe_plot_map.png
+--------------------------------------------------------------------------------
+Loaded 270 stamps and poses from: results/kiss_icp_estimated.tum
+Loaded 271 stamps and poses from: data/kitti_04_gt.tum
+--------------------------------------------------------------------------------
+Syncing results/kiss_icp_estimated.tum with reference.
+Timestamps are sorted, using binary search for matching.
+Found 270 of max. 270 possible matching timestamps between...
+	data/kitti_04_gt.tum
+and:	results/kiss_icp_estimated.tum
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning results/kiss_icp_estimated.tum to reference.
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99989174  0.01305385  0.00679073]
+ [ 0.00469904 -0.72060923  0.69332551]
+ [ 0.01394403 -0.69321854 -0.72059255]]
+Translation of alignment:
+[ 0.02857695 -0.5496036   0.39971558]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+name:	kiss_icp_estimated
+infos:
+	duration (s)	28.108708381652832
+	nr. of poses	270
+	path length (m)	393.5369154608245
+	pos_end (m)	[393.49925837  -1.35365167   5.51901693]
+	pos_start (m)	[ 0.02857695 -0.5496036   0.39971558]
+	t_end (s)	1317383468.4580128
+	t_start (s)	1317383440.3493044
+--------------------------------------------------------------------------------
+name:	kitti_04_gt
+infos:
+	duration (s)	28.108708381652832
+	nr. of poses	271
+	path length (m)	393.64526093865527
+	pos_end (m)	[393.5997    -0.448144   5.177395]
+	pos_start (m)	[-0.  0.  0.]
+	t_end (s)	1317383468.4580128
+	t_start (s)	1317383440.3493044
+--------------------------------------------------------------------------------
+Plot saved to results/traj_plot_trajectories.png
+Plot saved to results/traj_plot_xyz.png
+Plot saved to results/traj_plot_rpy.png
+Plot saved to results/traj_plot_speeds.png

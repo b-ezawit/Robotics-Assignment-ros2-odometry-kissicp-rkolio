@@ -7,13 +7,14 @@ REPO_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 VISUALIZE="${1:-true}"
 RATE="${RATE:-0.25}"
 LIDAR_TOPIC="${LIDAR_TOPIC:-/velodyne_points}"
-CONFIG_FILE="${REPO_DIR}/config/kiss_icp_config.yaml"
-INPUT_BAG="${REPO_DIR}/data/kitti_04_bag"
-ODOM_BAG="${REPO_DIR}/data/kiss_odom_bag"
-TUM_OUT="${REPO_DIR}/results/kiss_icp_estimated.tum"
+CONFIG_FILE="${CONFIG_FILE:-${REPO_DIR}/config/kiss_icp_config.yaml}"
+INPUT_BAG="${INPUT_BAG:-${REPO_DIR}/data/kitti_04_bag}"
+ODOM_BAG="${ODOM_BAG:-${REPO_DIR}/data/kiss_odom_bag}"
+TUM_OUT="${TUM_OUT:-${REPO_DIR}/results/kiss_icp_estimated.tum}"
 
 source /opt/ros/humble/setup.bash
 source "${HOME}/ros2_ws/install/setup.bash"
+export FASTDDS_BUILTIN_TRANSPORTS=UDPv4
 
 if [ ! -d "${INPUT_BAG}" ]; then
     echo "ERROR: Input ROS 2 bag not found at ${INPUT_BAG}"

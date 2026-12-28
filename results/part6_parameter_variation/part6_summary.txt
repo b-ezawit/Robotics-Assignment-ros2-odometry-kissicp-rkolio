@@ -1,0 +1,150 @@
+Part 6: Additional analysis (parameter variation)
+Baseline reference: ../kiss_icp_estimated.tum and ../evo_ate_rpe_summary.txt (mapping.voxel_size: 1.0)
+
+voxel_size | trajectory | matched_poses | ATE_RMSE_m | RPE_RMSE_m | RPE_median_m
+0.5 | results/part6_parameter_variation/kiss_v05.tum | 268/271 | 0.465366 | 0.303448 | 0.013784
+1.0 (baseline) | results/kiss_icp_estimated.tum | 270/271 | 0.321509 | 0.023039 | 0.018460
+2.0 | results/part6_parameter_variation/kiss_v20.tum | 271/271 | 0.373010 | 0.041078 | 0.032353
+
+=== VOXEL 0.5 ===
+--------------------------------------------------------------------------------
+Loaded 271 stamps and poses from: data/kitti_04_gt.tum
+Loaded 268 stamps and poses from: results/part6_parameter_variation/kiss_v05.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 268 of max. 268 possible matching timestamps between...
+	data/kitti_04_gt.tum
+and:	results/part6_parameter_variation/kiss_v05.tum
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99992011  0.01112096  0.00600794]
+ [ 0.00407842 -0.733746    0.67941163]
+ [ 0.01196402 -0.67933285 -0.73373274]]
+Translation of alignment:
+[ 4.8180982  -0.53414651  0.48375195]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 268 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	4.871694
+      mean	0.333854
+    median	0.267308
+       min	0.129952
+      rmse	0.465366
+       sse	58.039662
+       std	0.324202
+
+--------------------------------------------------------------------------------
+Loaded 271 stamps and poses from: data/kitti_04_gt.tum
+Loaded 268 stamps and poses from: results/part6_parameter_variation/kiss_v05.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 268 of max. 268 possible matching timestamps between...
+	data/kitti_04_gt.tum
+and:	results/part6_parameter_variation/kiss_v05.tum
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99992011  0.01112096  0.00600794]
+ [ 0.00407842 -0.733746    0.67941163]
+ [ 0.01196402 -0.67933285 -0.73373274]]
+Translation of alignment:
+[ 4.8180982  -0.53414651  0.48375195]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 266 pairs with delta 1.0 (m) among 268 poses using consecutive pairs.
+Compared 266 relative pose pairs, delta = 1.0 (m) with consecutive pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	4.941616
+      mean	0.033525
+    median	0.013784
+       min	0.002606
+      rmse	0.303448
+       sse	24.493386
+       std	0.301590
+
+=== VOXEL 2.0 ===
+--------------------------------------------------------------------------------
+Loaded 271 stamps and poses from: data/kitti_04_gt.tum
+Loaded 271 stamps and poses from: results/part6_parameter_variation/kiss_v20.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 271 of max. 271 possible matching timestamps between...
+	data/kitti_04_gt.tum
+and:	results/part6_parameter_variation/kiss_v20.tum
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99990568  0.01265806  0.00533004]
+ [ 0.00592305 -0.74755279  0.66417599]
+ [ 0.01239167 -0.66408178 -0.74755725]]
+Translation of alignment:
+[ 0.1828902  -0.5926109   0.48489219]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 271 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	1.102172
+      mean	0.323365
+    median	0.270396
+       min	0.123082
+      rmse	0.373010
+       sse	37.705955
+       std	0.185934
+
+--------------------------------------------------------------------------------
+Loaded 271 stamps and poses from: data/kitti_04_gt.tum
+Loaded 271 stamps and poses from: results/part6_parameter_variation/kiss_v20.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 271 of max. 271 possible matching timestamps between...
+	data/kitti_04_gt.tum
+and:	results/part6_parameter_variation/kiss_v20.tum
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99990568  0.01265806  0.00533004]
+ [ 0.00592305 -0.74755279  0.66417599]
+ [ 0.01239167 -0.66408178 -0.74755725]]
+Translation of alignment:
+[ 0.1828902  -0.5926109   0.48489219]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 270 pairs with delta 1.0 (m) among 271 poses using consecutive pairs.
+Compared 270 relative pose pairs, delta = 1.0 (m) with consecutive pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.109241
+      mean	0.036012
+    median	0.032353
+       min	0.003059
+      rmse	0.041078
+       sse	0.455593
+       std	0.019762
+

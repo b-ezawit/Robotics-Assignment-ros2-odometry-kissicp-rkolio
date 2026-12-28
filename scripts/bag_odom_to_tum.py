@@ -16,7 +16,7 @@ def main() -> None:
     args = parser.parse_args()
 
     typestore = get_typestore(Stores.ROS2_HUMBLE)
-    lines = []
+    rows = []
     with Reader(Path(args.bag)) as reader:
         connections = [c for c in reader.connections if c.topic == args.topic]
         if not connections:
@@ -26,10 +26,14 @@ def main() -> None:
             stamp = msg.header.stamp.sec + msg.header.stamp.nanosec * 1e-9
             p = msg.pose.pose.position
             q = msg.pose.pose.orientation
-            lines.append(
+            rows.append((
+                stamp,
                 f"{stamp:.9f} {p.x:.6f} {p.y:.6f} {p.z:.6f} "
-                f"{q.x:.6f} {q.y:.6f} {q.z:.6f} {q.w:.6f}"
-            )
+                f"{q.x:.6f} {q.y:.6f} {q.z:.6f} {q.w:.6f}",
+            ))
+
+    rows.sort(key=lambda item: item[0])
+    lines = [line for _, line in rows]
 
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     Path(args.output).write_text("\n".join(lines) + "\n")
